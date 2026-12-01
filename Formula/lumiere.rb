@@ -1,30 +1,30 @@
 class Lumiere < Formula
   desc "Review diffs in the terminal and discuss them with your coding agent"
   homepage "https://lumiere.computer"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/aduverger/lumiere/releases/download/v0.2.0/lumiere-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "3eb08e8122b1db75d1335f4e89dcd7106f4a8150dbe96bf2ffdb980f7e0760e0"
+      url "https://github.com/aduverger/lumiere/releases/download/v0.2.1/lumiere-v0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "c9189d5c7e04cc7065897eb77d285b90aa7819a57e4617cd4a1be2f48894637d"
     end
 
     on_arm do
-      url "https://github.com/aduverger/lumiere/releases/download/v0.2.0/lumiere-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "c5850c75aa119bec2a541c13e6510fbbd03c7a7d0825de3089a5cad31c093296"
+      url "https://github.com/aduverger/lumiere/releases/download/v0.2.1/lumiere-v0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "a61844a2b56ad7ecce1573b612dec28d7de7b8cb6dac7f727adf7c832f0a7f07"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/aduverger/lumiere/releases/download/v0.2.0/lumiere-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "57f9f3e760ceceb2e1e9ccd3450d9cd06b728889dc1b9a6b929bdf3463dfdbf5"
+      url "https://github.com/aduverger/lumiere/releases/download/v0.2.1/lumiere-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "22587bcb768e58ed2f4e9c2d6ebd35dd9f3d412772f34cc782b999087caccd46"
     end
 
     on_arm do
-      url "https://github.com/aduverger/lumiere/releases/download/v0.2.0/lumiere-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4e5f7c249833ac9ac63a529da66de634ee46efe4957f023162434a1655dba5d5"
+      url "https://github.com/aduverger/lumiere/releases/download/v0.2.1/lumiere-v0.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2fea2491ac82c7d6181fca95ff462ffa1be492c5a5ef7a74ed1d3a3e09e09824"
     end
   end
 
